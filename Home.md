@@ -5,4 +5,5 @@ Nombre: Jorge Alcivar Hurtado Duarte
 # INDICE
 
 ## [[Design Patterns]]
-## [[Design Patterns]]
+
+## [[Bibliografía]]
