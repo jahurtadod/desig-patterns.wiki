@@ -2,4 +2,7 @@ Welcome to the desig-patterns wiki!
 
 Nombre: Jorge Alcivar Hurtado Duarte
 
-### [[Design Patterns]]
+# INDICE
+
+## [[Design Patterns]]
+## [[Design Patterns]]
