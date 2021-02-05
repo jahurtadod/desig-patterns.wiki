@@ -54,18 +54,25 @@ Composite es un patrón de diseño estructural que te permite componer objetos e
 
 Digamos que decides crear un sistema de pedidos. Los pedidos pueden contener productos sencillos sin envolver, así como cajas llenas de productos... y otras cajas. ¿Cómo determinarás el precio total de ese pedido?
 
+Puedes intentar la solución directa: desenvolver todas las cajas, repasar todos los productos y calcular el total. Esto sería viable en el mundo real; pero en un programa no es tan fácil como ejecutar un bucle. Tienes que conocer de antemano las clases de _Productos_ y _Cajas_ a iterar, el nivel de anidación de las cajas y otros detalles desagradables. Todo esto provoca que la solución directa sea demasiado complicada, o incluso imposible.
 
 ### Solución
+La gran característica del Composite es la capacidad para ejecutar métodos de forma recursiva por toda la estructura de árbol y recapitular los resultados.
 
 ### Estructura
 
-<img src="https://refactoring.guru/images/patterns/diagrams/factory-method/structure.png">
+<img src="https://refactoring.guru/images/patterns/diagrams/composite/structure-es.png">
 
 ### Aplicabilidad 
+* Utiliza el patrón Composite cuando tengas que implementar una estructura de objetos con forma de árbol.
+* Utiliza el patrón cuando quieras que el código cliente trate elementos simples y complejos de la misma forma.
 
 ### Ventajas
+* Puedes trabajar con estructuras de árbol complejas con mayor comodidad: utiliza el polimorfismo y la recursión en tu favor.
+*_ Principio de abierto/cerrado._ Puedes introducir nuevos tipos de elemento en la aplicación sin descomponer el código existente, que ahora funciona con el árbol de objetos.
 
 ### Desventajas
+* Puede resultar difícil proporcionar una interfaz común para clases cuya funcionalidad difiere demasiado. En algunos casos, tendrás que generalizar en exceso la interfaz componente, provocando que sea más difícil de comprender.
 
-### [[Ejemplo: Factory Method DART-FLUTTER]]
+### [[Ejemplo: Composite DART-FLUTTER]]
 
