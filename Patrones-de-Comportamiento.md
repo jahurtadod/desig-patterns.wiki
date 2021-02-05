@@ -45,3 +45,37 @@ El patrón Template Method sugiere que dividas un algoritmo en una serie de paso
 * Los métodos plantilla tienden a ser más difíciles de mantener cuantos más pasos tengan.
 
 ### [[Ejemplo: Template Method SWIFT]]
+
+## Observer
+
+### Propósito
+Observer es un patrón de diseño de comportamiento que te permite definir un mecanismo de suscripción para notificar a varios objetos sobre cualquier evento que le suceda al objeto que están observando.
+
+### Problema
+UN cliente visita una tienda cada día para comprobar la disponibilidad del producto. Pero, mientras el producto está en camino, la mayoría de estos viajes serán en vano.
+
+Por otro lado, la tienda podría enviar cientos de correos a todos los clientes cada vez que hay un nuevo producto disponible. Esto ahorraría a los clientes los interminables viajes a la tienda, pero, al mismo tiempo, molestaría a otros clientes que no están interesados en los nuevos productos.
+
+Parece que nos encontramos ante un conflicto. O el cliente pierde tiempo comprobando la disponibilidad del producto, o bien la tienda desperdicia recursos notificando a los clientes equivocados.
+
+### Solución
+El objeto que tiene un estado interesante suele denominarse sujeto, pero, como también va a notificar a otros objetos los cambios en su estado, le llamaremos notificador (en ocasiones también llamado publicador). El resto de los objetos que quieren conocer los cambios en el estado del notificador, se denominan suscriptores.
+
+El patrón Observer sugiere que añadas un mecanismo de suscripción a la clase notificadora para que los objetos individuales puedan suscribirse o cancelar su suscripción a un flujo de eventos que proviene de esa notificadora. 
+
+### Estructura
+
+<img src="https://refactoring.guru/images/patterns/diagrams/observer/structure.png">
+
+### Aplicabilidad 
+* Utiliza el patrón Observer cuando los cambios en el estado de un objeto puedan necesitar cambiar otros objetos y el grupo de objetos sea desconocido de antemano o cambie dinámicamente.
+* Utiliza el patrón cuando algunos objetos de tu aplicación deban observar a otros, pero sólo durante un tiempo limitado o en casos específicos.
+
+### Ventajas
+* Principio de abierto/cerrado. Puedes introducir nuevas clases suscriptoras sin tener que cambiar el código de la notificadora (y viceversa si hay una interfaz notificadora).
+* Puedes establecer relaciones entre objetos durante el tiempo de ejecución.
+
+### Desventajas
+* Los suscriptores son notificados en un orden aleatorio.
+
+### [[Ejemplo: Observer SWIFT]]
