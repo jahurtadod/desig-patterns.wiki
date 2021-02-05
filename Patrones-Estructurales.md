@@ -21,7 +21,7 @@ En cierto momento, decides mejorar la aplicación integrando una inteligente bib
 Podrías cambiar la biblioteca para que funcione con XML. Sin embargo, esto podría descomponer parte del código existente que depende de la biblioteca. Y, lo que es peor, podrías no tener siquiera acceso al código fuente de la biblioteca, lo que hace imposible esta solución.
 
 ### Solución
-El patrón Adapter actúa como envoltorio entre dos objetos. Atrapa las llamadas a un objeto y las transforma a un formato y una interfaz reconocible para el segundo objeto.
+El patrón Adapter crea un intermediario entre dos interfaces de clase incompatibles, lo que permite que una funcione con la otra. Esto funciona de manera muy similar a los adaptadores físicos en el mundo real, como los que se conectan a un cable de alimentación para permitir que un dispositivo obtenga energía de una toma de corriente externa, o los que le permiten leer datos de un tipo de tarjeta de memoria en una unidad hecha para otro tipo o tamaño. La clase intermedia actúa como un puente entre su código de cliente y otra clase. También puede pensar en la clase de adaptador como un envoltorio alrededor de un objeto de otra clase.
 
 ### Estructura
 
@@ -43,3 +43,29 @@ El patrón Adapter actúa como envoltorio entre dos objetos. Atrapa las llamadas
 * La complejidad general del código aumenta, ya que debes introducir un grupo de nuevas interfaces y clases. En ocasiones resulta más sencillo cambiar la clase de servicio de modo que coincida con el resto de tu código.
 
 ### [[Ejemplo: Adapter DART-FLUTTER]]
+
+## Composite
+
+### Propósito
+Composite es un patrón de diseño estructural que te permite componer objetos en estructuras de árbol y trabajar con esas estructuras como si fueran objetos individuales.
+
+### Problema
+> El uso del patrón Composite sólo tiene sentido cuando el modelo central de tu aplicación puede representarse en forma de árbol.
+
+Digamos que decides crear un sistema de pedidos. Los pedidos pueden contener productos sencillos sin envolver, así como cajas llenas de productos... y otras cajas. ¿Cómo determinarás el precio total de ese pedido?
+
+
+### Solución
+
+### Estructura
+
+<img src="https://refactoring.guru/images/patterns/diagrams/factory-method/structure.png">
+
+### Aplicabilidad 
+
+### Ventajas
+
+### Desventajas
+
+### [[Ejemplo: Factory Method DART-FLUTTER]]
+
