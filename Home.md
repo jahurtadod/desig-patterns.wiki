@@ -7,5 +7,3 @@
 [[Patrones Estructurales]]
 
 [[Patrones de Comportamiento]]
-
-### [[Bibliografía]]
