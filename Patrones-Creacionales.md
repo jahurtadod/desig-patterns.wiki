@@ -28,3 +28,29 @@ Al final acabarás con un código bastante sucio, plagado de condicionales que c
 
 > Siempre y cuando todas las clases de producto implementen una interfaz común, podrás pasar sus objetos al código cliente sin descomponerlo.
 
+El patrón Factory Method define un método que debe utilizarse para crear objetos, en lugar de una llamada directa al constructor (operador _new_). Las subclases pueden sobrescribir este método para cambiar las clases de los objetos que se crearán.
+
+### Estructura
+
+<img src="https://refactoring.guru/images/patterns/diagrams/factory-method/structure.png">
+
+### Aplicabilidad 
+* Utiliza el Factory Method cuando no conozcas de antemano las dependencias y los tipos exactos de los objetos con los que deba funcionar tu código.
+* Utiliza el Factory Method cuando quieras ofrecer a los usuarios de tu biblioteca o framework, una forma de extender sus componentes internos.
+* Utiliza el Factory Method cuando quieras ahorrar recursos del sistema mediante la reutilización de objetos existentes en lugar de reconstruirlos cada vez.
+
+### Ventajas
+* Evitas un acoplamiento fuerte entre el creador y los productos concretos.
+* _Principio de responsabilidad única._ Puedes mover el código de creación de producto a un lugar del programa, haciendo que el código sea más fácil de mantener.
+* _Principio de abierto/cerrado._ Puedes incorporar nuevos tipos de productos en el programa sin descomponer el código cliente existente.
+
+### Desventajas
+* Puede ser que el código se complique, ya que debes incorporar una multitud de nuevas subclases para implementar el patrón. La situación ideal sería introducir el patrón en una jerarquía existente de clases creadoras.
+
+### Ejemplo: Factory Method DART-FLUTTER
+
+
+
+
+
+
