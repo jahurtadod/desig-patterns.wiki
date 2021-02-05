@@ -3,6 +3,9 @@
 ### [[Design Patterns]]
 
 [[Patrones Creacionales]]
-[[Patrones Creacionales]]
+
+[[Patrones estructurales]]
+
+[[Patrones de comportamiento]]
 
 ### [[Bibliografía]]
