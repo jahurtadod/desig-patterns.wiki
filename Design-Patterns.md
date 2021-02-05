@@ -21,3 +21,10 @@ Una analogía de un algoritmo sería una receta de cocina: ambos cuentan con pas
 * No intentar forzarlos.
 * Son soluciones a problemas, no soluciones para encontrar problemas (no pensar demasiado).
 * Si se usan en el lugar correcto de manera correcta, pueden resultar un salvador; o de lo contrario pueden resultar en un horrible lío de código.
+
+### Clasificación de los patrones
+
+Los patrones de diseño varían en su complejidad, nivel de detalle y escala de aplicabilidad al sistema completo que se diseña. Todos los patrones pueden clasificarse por su **propósito**:
+* Los **patrones creacionales** proporcionan mecanismos de creación de objetos que incrementan la flexibilidad y la reutilización de código existente.
+* Los **patrones estructurales** explican cómo ensamblar objetos y clases en estructuras más grandes a la vez que se mantiene la flexibilidad y eficiencia de la estructura.
+* Los **patrones de comportamiento** se encargan de una comunicación efectiva y la asignación de responsabilidades entre objetos.
