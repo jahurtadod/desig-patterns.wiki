@@ -4,8 +4,8 @@
 
 [[Patrones Creacionales]]
 
-[[Patrones estructurales]]
+[[Patrones Estructurales]]
 
-[[Patrones de comportamiento]]
+[[Patrones de Comportamiento]]
 
 ### [[Bibliografía]]
