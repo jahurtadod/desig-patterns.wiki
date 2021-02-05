@@ -1,5 +1,5 @@
-# INDICE
+## INDICE
 
-## [[Design Patterns]]
+### [[Design Patterns]]
 
-## [[Bibliografía]]
+### [[Bibliografía]]
