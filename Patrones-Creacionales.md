@@ -47,7 +47,7 @@ El patrón Factory Method define un método que debe utilizarse para crear objet
 ### Desventajas
 * Puede ser que el código se complique, ya que debes incorporar una multitud de nuevas subclases para implementar el patrón. La situación ideal sería introducir el patrón en una jerarquía existente de clases creadoras.
 
-### Ejemplo: Factory Method DART-FLUTTER
+### [[Ejemplo: Factory Method DART-FLUTTERs]]
 
 
 
