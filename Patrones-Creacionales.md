@@ -50,7 +50,38 @@ El patrón Factory Method define un método que debe utilizarse para crear objet
 ### [[Ejemplo: Factory Method DART-FLUTTER]]
 
 
+## Abstract Factory
 
+### Propósito
+Abstract Factory es un patrón de diseño creacional que nos permite producir familias de objetos relacionados sin especificar sus clases concretas.
 
+### Problema
+Imagina que tienes una tienda de muebles, donde existe una familia de productos relacionados (silla, sofá, mesa) e existen variables de cada familia.
+
+Necesitamos una forma de crear objetos individuales de mobiliario para que combinen con otros objetos de la misma familia. 
+
+Además, no queremos cambiar el código existente al añadir al programa nuevos productos o familias de productos. Los comerciantes de muebles actualizan sus catálogos muy a menudo, y debemos evitar tener que cambiar el código principal cada vez que esto ocurra.
+
+### Solución
+El patrón Abstract Factory define una interfaz para crear todos los productos, pero deja la propia creación de productos para las clases de fábrica concretas. Cada tipo de fábrica se corresponde con cierta variedad de producto.
+
+El código cliente invoca los métodos de creación de un objeto de fábrica en lugar de crear los productos directamente con una llamada al constructor (operador _new_). Como una fábrica se corresponde con una única variante de producto, todos sus productos serán compatibles.
+
+### Estructura
+
+<img src="https://refactoring.guru/images/patterns/diagrams/abstract-factory/structure.png">
+
+### Aplicabilidad 
+*  Utiliza el patrón Abstract Factory cuando tu código deba funcionar con varias familias de productos relacionados, pero no desees que dependa de las clases concretas de esos productos, ya que puede ser que no los conozcas de antemano o sencillamente quieras permitir una futura extensibilidad.
+### Ventajas
+* Puedes tener la certeza de que los productos que obtienes de una fábrica son compatibles entre sí.
+* Evitas un acoplamiento fuerte entre productos concretos y el código cliente.
+* _Principio de responsabilidad única._ Puedes mover el código de creación de productos a un solo lugar, haciendo que el código sea más fácil de mantener.
+* _Principio de abierto/cerrado._ Puedes introducir nuevas variantes de productos sin descomponer el código cliente existente.
+
+### Desventajas
+* Puede ser que el código se complique más de lo que debería, ya que se introducen muchas nuevas interfaces y clases junto al patrón.
+
+### [[Ejemplo: Abstract Method DART-FLUTTER]]
 
 
