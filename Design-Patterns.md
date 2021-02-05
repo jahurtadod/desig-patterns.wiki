@@ -12,7 +12,12 @@ Una analogía de un algoritmo sería una receta de cocina: ambos cuentan con pas
 
 ### Ventajas de aprender sobre patrones
 
-* Los patrones de diseño son un juego de herramientas de soluciones comprobadas a problemas habituales en el diseño de software. Incluso aunque nunca te encuentres con estos problemas, conocer los patrones sigue siendo de utilidad, porque te enseña a resolver todo tipo de problemas utilizando principios del diseño orientado a objetos.
-
+* Los patrones de diseño son un juego de herramientas de soluciones comprobadas a problemas habituales en el diseño de software.
 * Los patrones de diseño definen un lenguaje común que se puede utilizar dentro de un equipo para comunicarse de forma más eficiente. 
 
+### Temas a considerar
+
+* Los patrones de diseño no son una solución milagrosa para todos los problemas.
+* No intentar forzarlos.
+* Son soluciones a problemas, no soluciones para encontrar problemas (no pensar demasiado).
+* Si se usan en el lugar correcto de manera correcta, pueden resultar un salvador; o de lo contrario pueden resultar en un horrible lío de código.
