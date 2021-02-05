@@ -2,4 +2,6 @@
 
 ### [[Design Patterns]]
 
+[[Patrones Creacionales]]
+
 ### [[Bibliografía]]
