@@ -24,7 +24,9 @@ Una analogía de un algoritmo sería una receta de cocina: ambos cuentan con pas
 
 ### Clasificación de los patrones
 
-Los patrones de diseño varían en su complejidad, nivel de detalle y escala de aplicabilidad al sistema completo que se diseña. Todos los patrones pueden clasificarse por su **propósito**:
+Los patrones de diseño varían en su complejidad, nivel de detalle y escala de aplicabilidad al sistema completo que se diseña. 
+
+Todos los patrones pueden clasificarse por su **propósito**:
 * Los **patrones creacionales** proporcionan mecanismos de creación de objetos que incrementan la flexibilidad y la reutilización de código existente.
 * Los **patrones estructurales** explican cómo ensamblar objetos y clases en estructuras más grandes a la vez que se mantiene la flexibilidad y eficiencia de la estructura.
 * Los **patrones de comportamiento** se encargan de una comunicación efectiva y la asignación de responsabilidades entre objetos.
